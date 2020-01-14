@@ -13,3 +13,6 @@ https://tools.ietf.org/html/rfc7540
 # memo
 
 https://developer.mozilla.org/ja/docs/Web/HTTP/Basics_of_HTTP/Evolution_of_HTTP
+
+マルチスレッド
+https://doc.rust-jp.rs/book/second-edition/ch20-00-final-project-a-web-server.html
